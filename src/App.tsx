@@ -490,7 +490,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-sm text-gray-400 font-medium uppercase tracking-wider mb-1">Email Us</p>
-                  <p className="text-lg font-semibold">hello@hksolutions.com</p>
+                  <p className="text-lg font-semibold">harshalkawalkar05@gmil.com</p>
                 </div>
               </div>
               
@@ -500,7 +500,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-sm text-gray-400 font-medium uppercase tracking-wider mb-1">Call Us</p>
-                  <p className="text-lg font-semibold">+1 (555) 123-4567</p>
+                  <p className="text-lg font-semibold">+91 8600804010</p>
                 </div>
               </div>
               
@@ -510,7 +510,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-sm text-gray-400 font-medium uppercase tracking-wider mb-1">Visit Us</p>
-                  <p className="text-lg font-semibold">123 Digital Way, Tech City, TC 10101</p>
+                  <p className="text-lg font-semibold">Ahemdabad</p>
                 </div>
               </div>
             </div>
